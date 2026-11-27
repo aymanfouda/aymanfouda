@@ -28,3 +28,4 @@ I'm a full stack algo trading developer. I turn traders' ideas into working syst
 
 - Website: [aymanfouda.com](https://aymanfouda.com)
 - Fiverr: [fiverr.com/ayman_fouda](https://www.fiverr.com/ayman_fouda)
+- LinkedIn: [linkedin.com/in/aymanfouda](https://www.linkedin.com/in/aymanfouda)
